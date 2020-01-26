@@ -75,7 +75,7 @@ Oggetto con i seguenti campi:
     )]
 
           
-L'oggetto `Fares` ha campi che si spiegano da soli perciò non li elenco, basta guardare una risposta per capirli. Fa eccezione `ProductClass`, che codifica la classe del servizio: `S` corrisponde a Smart, `T` a Comfort, `P` a Prima e `C` a Club.
+L'oggetto `Fares` ha campi che si spiegano da soli perciò non li elenco, basta guardare una risposta per capirli. Fa eccezione `ProductClass`, che codifica la classe del servizio: `S` corrisponde a Smart, `T` a comforT, `P` a Prima e `C` a Club.
 
 ### Query d'esempio
 
