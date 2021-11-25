@@ -4,7 +4,7 @@ Tutte le risposte e il corpo delle richieste dell'api sono in formato json, i ca
 
 Tutte le chiamate sono autenticate tramite un campo `Signature` nel body della richiesta, per ottenere tale stringa si usa:
 
-**POST:** https://big.ntvspa.it/BIG/v6/rest/SessionManager.svc/Login
+**POST:** https://big.ntvspa.it/BIG/v7/Rest/SessionManager.svc/Login
 
 Con i seguenti parametri:
 
