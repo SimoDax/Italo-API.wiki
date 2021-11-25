@@ -24,6 +24,7 @@ Oggetto con un solo campo, `Signature`, da passare alle richieste successive
 Con il seguente oggetto nel corpo della richiesta:
 
     Signature: il codice restituito dalla chiamata di login
+    SourceSystem: settatelo a 2
     GetAvailableTrains:
     (
         DepartureStation: sigla a 3 caratteri della stazione di partenza (vedi sotto)
@@ -37,7 +38,6 @@ Con il seguente oggetto nel corpo della richiesta:
         OverrideIntervalTimeRestriction: se true, se non trova soluzioni prova a estendere la ricerca, altrimenti si può omettere
         CurrencyCode: stringa per indicare la valuta, "EUR" per gli euro
         IsGuest: legato al tipo di autenticazione, mettetelo true
-        SourceSystem: settatelo a 2
         RoundTrip: se true cerca soluzioni A/R, ma richiede che vengano settati altri due campi per la finestra di ricerca del viaggio di ritorno, rispettivamente RoundTripIntervalStartDateTime e RoundTripIntervalEndDateTime
     )
 
