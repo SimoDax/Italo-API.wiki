@@ -19,7 +19,7 @@ Oggetto con un solo campo, `Signature`, da passare alle richieste successive
 <br/><br/>
 ## Ricerca soluzioni
 
-**POST:** https://big.ntvspa.it/BIG/v6/rest/BookingManager.svc/GetAvailableTrains
+**POST:** https://big.ntvspa.it/BIG/v7/Rest/BookingManager.svc/GetAvailableTrains
 
 Con il seguente oggetto nel corpo della richiesta:
 
