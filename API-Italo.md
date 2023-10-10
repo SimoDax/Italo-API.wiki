@@ -35,7 +35,7 @@ Con il seguente oggetto nel corpo della richiesta:
         ChildNumber: intero, numero di bambini (0-13 anni)
         InfantNumber: intero, numero di neonati (0-36 mesi)
         SeniorNumber: intero, numero di over 60 per la ricerca
-        OverrideIntervalTimeRestriction: se true, se non trova soluzioni prova a estendere la ricerca, altrimenti si può omettere
+        OverrideIntervalTimeRestriction: true, altrimenti le ricerche su intervalli temporali di svariate ore non vengono accettate
         CurrencyCode: stringa per indicare la valuta, "EUR" per gli euro
         IsGuest: legato al tipo di autenticazione, mettetelo true
         RoundTrip: se true cerca soluzioni A/R, ma richiede che vengano settati altri due campi per la finestra di ricerca del viaggio di ritorno, rispettivamente RoundTripIntervalStartDateTime e RoundTripIntervalEndDateTime
